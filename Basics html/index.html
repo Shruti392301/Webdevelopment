@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML ALL Basics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Paragram & anchor</h1>
+    <h2>MAin Cooksmarks</h2>
+    <h3>MAin Cooksmarks</h3>
+    <p>This is a paragraph of text that provides some information about the topic at hand. It can contain multiple
+        sentences and is used to convey detailed information.</p>
+    <a target="_blank" href="https://wwww.google.com">open google</a>
+    <!-- This _blank help to open the link in new tab-->
+
+    <h1>Images</h1>
+    <img width="150" height="150" src="image.png" alt="Eye image">
+    <!-- scr shows image and alt shows if error in mage address-->
+
+    <h1>Tables</h1>
+    <table>
+        <thead></thead>
+        <tr>
+            <th colspan="4">Information</th>
+        </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">Employee</td>
+                <td>Name</td>
+                <td>Designation</td>
+                <td>Language</td>
+            </tr>
+            <tr>
+                <td>Shruti</td>
+                <td>Programmer</td>
+                <td>Python</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <td colspan="4">Employee details</td>
+        </tfoot>
+    </table>
+
+    <h1>List</h1>
+    <ul type="square"> <!-- Square, disc, circle-->
+        <li>Harry</li>
+        <li>Shruti</li>
+        <li>Maruti</li>
+    </ul>
+    <ol>
+        <li>Gaikwad</li>
+        <li>Kedari</li>
+        <li>Gurkha</li>
+    </ol>
+
+    <h1>Harry </h1>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur necessitatibus aliquam vel, sed ullam possimus
+        tempora provident libero dolorum molestiae nam molestias voluptatum asperiores ipsa porro obcaecati animi
+        tenetur? Sit!</p>
+
+    <h1>Forms and input tages</h1>
+    <form action="post">
+        <div>
+            <label for="Name">Name: </label>
+            <input type="text" name="username" placeholder="Enter your name">
+        </div>
+        <div>
+            <label for="Gender">Gender:</label>
+            <input type="radio" id="male" name="Gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="Female" name="Gender" value="female">
+            <label for="female">Female</label>
+        </div>
+        <div>
+            <label for="Language">Languages: </label>
+            <input type="checkbox" id="English" name="languages" value="yes">
+            <label for="English">English</label>
+            <input type="checkbox" id="Marathi" name="languages" value="yes">
+            <label for="Marathi">Marathi</label>
+        </div>
+        <div>
+            <label for="comment" placeholder="Enter Your Feedback">Enter your Comment:</label>
+            <textarea name="comments" rows="4" cols="50"></textarea>
+        </div>
+        <div>
+            <label for="Course">Course:</label>
+            <select name="Course">
+                <option value="Artificial Intelligence">Artificial Intelligence</option>
+                <option value="Machine Learning">Machine Learning</option>
+                <option value="Data Science">Data Science</option>
+            </select>
+        </div>
+    </form>
+
+    <h1>CLasses ID</h1>
+    <div id="firstdiv" class="red bg-yellow">First</div>
+    <div id="seconddiv" class="red bg-yellow">Second</div>
+
+    <h1>video</h1>
+    <video src="video.mp4" height="300" controls poster="image.jpg"></video>
+    <h1>Audio</h1>
+    <audio src="audio.mpeg" controls> </audio>
+
+    <h1>HTML Entities</h1>
+    This is the vode for paragraph &lt;p&gt;&lt;/p&gt;
+    <pre>
+        This is a paragrahpg
+            This a sub paragraph
+    </pre>
+
+</body>
+
+</html>

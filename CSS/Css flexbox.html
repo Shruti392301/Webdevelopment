@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox Properties</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .container {
+            border: 3px solid black;
+            padding: 15px;
+            height: 250px;
+
+            /* 1. Display Flex */
+            display: flex;
+
+            /* 2. Flex Direction */
+            flex-direction: row;
+
+            /* 3. Flex Wrap */
+            flex-wrap: wrap;
+
+            /* 4. Justify Content */
+            justify-content: center;
+
+            /* 5. Align Items */
+            align-items: center;
+
+            /* 6. Align Content */
+            align-content: center;
+
+            /* 7. Gap */
+            gap: 10px;
+
+            /* 8. Row Gap */
+            row-gap: 15px;
+
+            /* 9. Column Gap */
+            column-gap: 20px;
+        }
+
+        .item {
+            height: 70px;
+            width: 70px;
+            background-color: coral;
+            border: 2px solid red;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 20px;
+        }
+
+        /* 10. Flex Grow */
+        .item1 {
+            flex-grow: 1;
+        }
+
+        /* 11. Flex Shrink */
+        .item2 {
+            flex-shrink: 1;
+        }
+
+        /* 12. Flex Basis */
+        .item3 {
+            flex-basis: 100px;
+        }
+
+        /* 13. Align Self */
+        .item4 {
+            align-self: flex-start;
+        }
+
+        /* 14. Order */
+        .item5 {
+            order: -1;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Flexbox Properties</h1>
+
+    <div class="container">
+
+        <div class="item item1">1</div>
+        <div class="item item2">2</div>
+        <div class="item item3">3</div>
+        <div class="item item4">4</div>
+        <div class="item item5">5</div>
+
+    </div>
+
+</body>
+</html>

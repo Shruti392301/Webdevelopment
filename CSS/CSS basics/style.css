@@ -1,0 +1,9 @@
+h3{
+    background-color: pink;
+    color:rgb(63, 39, 39);
+}
+
+
+.parent > p {
+    color: red;
+}

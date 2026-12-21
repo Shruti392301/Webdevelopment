@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Fit Example</title>
+
+    <style>
+        .container {
+            display: flex;
+            gap: 30px;
+        }
+
+        .box {
+            width: 300px;
+            height: 200px;
+            border: 2px solid black;
+        }
+
+        .cover {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .contain {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div>
+            <h2>Object Fit: Cover</h2>
+            <div class="box">
+                <img src="image.png" class="cover">
+            </div>
+        </div>
+
+        <div>
+            <h2>Object Fit: Contain</h2>
+            <div class="box">
+                <img src="image.png" class="contain">
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Shadow Properties</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            text-shadow: 2px 2px 5px gray;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            padding: 30px;
+        }
+
+        .box {
+            height: 120px;
+            width: 120px;
+            background-color: coral;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        /* Box Shadows */
+
+        .box1 {
+            box-shadow: 5px 5px gray;
+        }
+
+        .box2 {
+            box-shadow: 5px 5px 10px gray;
+        }
+
+        .box3 {
+            box-shadow: 5px 5px 10px 5px gray;
+        }
+
+        .box4 {
+            box-shadow: -5px -5px 10px blue;
+        }
+
+        .box5 {
+            box-shadow: inset 5px 5px 10px gray;
+        }
+
+        .box6 {
+            box-shadow: 5px 5px 10px red;
+        }
+
+        .box7 {
+            box-shadow: 5px 5px 10px red,
+                        -5px -5px 10px blue;
+        }
+
+        .box8 {
+            box-shadow: none;
+        }
+
+        /* Text Shadows */
+
+        .text1 {
+            text-shadow: 2px 2px gray;
+        }
+
+        .text2 {
+            text-shadow: 3px 3px 5px gray;
+        }
+
+        .text3 {
+            text-shadow: 2px 2px 5px red;
+        }
+
+        .text4 {
+            text-shadow: 2px 2px 3px red,
+                         -2px -2px 3px blue;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Shadow Properties</h1>
+
+    <h2>Box Shadow</h2>
+
+    <div class="container">
+
+        <div class="box box1">Simple</div>
+
+        <div class="box box2">Blur</div>
+
+        <div class="box box3">Spread</div>
+
+        <div class="box box4">Negative</div>
+
+        <div class="box box5">Inset</div>
+
+        <div class="box box6">Colored</div>
+
+        <div class="box box7">Multiple</div>
+
+        <div class="box box8">None</div>
+
+    </div>
+
+    <h2>Text Shadow</h2>
+
+    <div class="container">
+
+        <h2 class="text1">Simple Shadow</h2>
+
+        <h2 class="text2">Blur Shadow</h2>
+
+        <h2 class="text3">Colored Shadow</h2>
+
+        <h2 class="text4">Multiple Shadow</h2>
+
+    </div>
+
+</body>
+</html>

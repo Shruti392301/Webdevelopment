@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transform Properties</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            padding: 30px;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: coral;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            font-weight: bold;
+        }
+
+        /* 1. TRANSLATE */
+        .translate {
+            transform: translate(30px, 20px);
+        }
+
+        .translateX {
+            transform: translateX(30px);
+        }
+
+        .translateY {
+            transform: translateY(30px);
+        }
+
+        .translateZ {
+            transform: perspective(300px) translateZ(30px);
+        }
+
+        /* 2. ROTATE */
+        .rotate {
+            transform: rotate(45deg);
+        }
+
+        .rotateX {
+            transform: perspective(300px) rotateX(45deg);
+        }
+
+        .rotateY {
+            transform: perspective(300px) rotateY(45deg);
+        }
+
+        .rotateZ {
+            transform: rotateZ(45deg);
+        }
+
+        /* 3. SCALE */
+        .scale {
+            transform: scale(1.3);
+        }
+
+        .scaleX {
+            transform: scaleX(1.5);
+        }
+
+        .scaleY {
+            transform: scaleY(1.5);
+        }
+
+        .scaleZ {
+            transform: perspective(300px) scaleZ(2);
+        }
+
+        /* 4. SKEW */
+        .skew {
+            transform: skew(20deg, 10deg);
+        }
+
+        .skewX {
+            transform: skewX(20deg);
+        }
+
+        .skewY {
+            transform: skewY(20deg);
+        }
+
+        /* 5. MATRIX */
+        .matrix {
+            transform: matrix(1, 0, 0, 1, 30, 20);
+        }
+
+        /* OTHER TRANSFORM PROPERTIES */
+        .origin {
+            transform: rotate(45deg);
+            transform-origin: top left;
+        }
+
+        .style3d {
+            transform-style: preserve-3d;
+        }
+
+        .perspective {
+            transform: perspective(200px) rotateY(45deg);
+        }
+
+        .backface {
+            transform: rotateY(180deg);
+            backface-visibility: hidden;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transform Properties</h1>
+
+    <div class="container">
+
+        <div>
+            <h3>1. Translate</h3>
+            <div class="box translate">Translate</div>
+        </div>
+
+        <div>
+            <h3>2. Translate X</h3>
+            <div class="box translateX">X-axis</div>
+        </div>
+
+        <div>
+            <h3>3. Translate Y</h3>
+            <div class="box translateY">Y-axis</div>
+        </div>
+
+        <div>
+            <h3>4. Translate Z</h3>
+            <div class="box translateZ">Z-axis</div>
+        </div>
+
+        <div>
+            <h3>5. Rotate</h3>
+            <div class="box rotate">Rotate</div>
+        </div>
+
+        <div>
+            <h3>6. Rotate X</h3>
+            <div class="box rotateX">Rotate X</div>
+        </div>
+
+        <div>
+            <h3>7. Rotate Y</h3>
+            <div class="box rotateY">Rotate Y</div>
+        </div>
+
+        <div>
+            <h3>8. Rotate Z</h3>
+            <div class="box rotateZ">Rotate Z</div>
+        </div>
+
+        <div>
+            <h3>9. Scale</h3>
+            <div class="box scale">Scale</div>
+        </div>
+
+        <div>
+            <h3>10. Scale X</h3>
+            <div class="box scaleX">Scale X</div>
+        </div>
+
+        <div>
+            <h3>11. Scale Y</h3>
+            <div class="box scaleY">Scale Y</div>
+        </div>
+
+        <div>
+            <h3>12. Scale Z</h3>
+            <div class="box scaleZ">Scale Z</div>
+        </div>
+
+        <div>
+            <h3>13. Skew</h3>
+            <div class="box skew">Skew</div>
+        </div>
+
+        <div>
+            <h3>14. Skew X</h3>
+            <div class="box skewX">Skew X</div>
+        </div>
+
+        <div>
+            <h3>15. Skew Y</h3>
+            <div class="box skewY">Skew Y</div>
+        </div>
+
+        <div>
+            <h3>16. Matrix</h3>
+            <div class="box matrix">Matrix</div>
+        </div>
+
+        <div>
+            <h3>17. Transform Origin</h3>
+            <div class="box origin">Origin</div>
+        </div>
+
+        <div>
+            <h3>18. Perspective</h3>
+            <div class="box perspective">3D</div>
+        </div>
+
+        <div>
+            <h3>19. Backface</h3>
+            <div class="box backface">Backface</div>
+        </div>
+
+    </div>
+
+</body>
+</html>
