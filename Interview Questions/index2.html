@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smooth Scroll Test</title>
+
+    <style>
+        body {
+            min-height: 2000px;
+            font-family: Arial;
+            text-align: center;
+            margin: 0;
+        }
+
+        .bottom-section {
+            margin-top: 1800px;
+            padding: 30px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Website</h1>
+    <p>Scroll down to test smooth scrolling.</p>
+
+    <div class="bottom-section">
+        <h2>You have reached the bottom!</h2>
+
+        <button onclick="smoothScrollToTop()">
+            Back to Top ↑
+        </button>
+    </div>
+
+    <script src="14_Solutions.js"></script>
+
+</body>
+</html>
