@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# VS Code
+.vscode/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+tempCodeRunnerFile.js
+dist/
+build/
